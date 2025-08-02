@@ -301,15 +301,19 @@ int main(){
           int time;
           string name;
          
-         cout<<"enter the task: "<<endl;
-         cin>>name;
-         cout<<"enter the priority: "<<endl;
-         cin>> pr;
-         cout<<"enter the time: "<<endl;
-         cin>>time;
+          my_list.addTask("w1", 4, time);
+          my_list.addTask("w2", 4, time);
+          my_list.addTask("w3", 4, time);
+          my_list.addTask("w4", 3, time);
+          my_list.addTask("w5", 3, time);
+          my_list.addTask("w6", 3, time);
+          my_list.addTask("w67", 5, time);
+          my_list.addTask("w45", 2, time);
+          my_list.addTask("work1", 2, time);
+          my_list.addTask("work3", 5, time);
+          my_list.addTask("work5", 1, time);
+          my_list.addTask("work6", 1, time);
          
-          
-         my_list.addTask(name, pr, time);
          break;
          
        }
